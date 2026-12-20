@@ -1,0 +1,5 @@
+{
+  "board": "NPU ID : 0\nSoftware Version : 99.1.0\nFirmware Version : 99.2.0.1.0\nCompatibility : OK",
+  "chip": "NPU ID : 0\nChip ID : 0\nChip Type : Ascend\nChip Name : 910B3\nChip Version : V9",
+  "toolkit": "version=99.3.0"
+}

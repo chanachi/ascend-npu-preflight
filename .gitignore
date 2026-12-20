@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env*
+.DS_Store
+*.log
+*.zip
+*.json
+!examples/baseline.json
+!examples/complete.json
+!examples/missing.json
+!examples/changed.json
+reports/
+local/
+dist/
+build/

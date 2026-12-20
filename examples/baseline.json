@@ -1,0 +1,7 @@
+{
+  "soc": "Ascend910B3",
+  "revision": "V9",
+  "driver": "99.1.0",
+  "firmware": "99.2.0.1.0",
+  "toolkit": "99.3.0"
+}
